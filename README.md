@@ -1,158 +1,175 @@
-
-<!-- ========== ANIMATED BANNER ========== -->
+ <!-- ========== ANIMATED GIF BANNER ========== -->
 
 <p align="center">
-  <img
-   src="assets/particle-banner.gif"
-    hight: 100%
-    widht: 100%
-    object-position: 100% 50%
-    alt="Animated Particle Banner"
-  />
+  <img src="assets/particle-banner.gif" width="100%" alt="Animated Particle Banner"/>
 </p>
 
 <!-- ========== PROFILE HEADER ========== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:3b0000,50:7a0000,100:b30000&customColorList=18,20,22,24&text=Zlatislav%20Panteleev&fontSize=65&fontAlign=50&fontAlignY=38&desc=Software%20Developer%20%7C%20Game%20Development&descAlign=50&descAlignY=63&animation=fadeIn" width="100%" />
-
-<hr style="border: 1px solid #6a0dad; width: 50%;">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:061426,50:003B66,100:00D9FF&text=Zlatislav%20Panteleev&fontSize=60&fontColor=00D9FF&fontAlign=50&fontAlignY=40&desc=Software%20Developer&descSize=17&descColor=8BE9FF&descAlign=50&descAlignY=65&animation=fadeIn" width="100%"/>
 
 </div>
 
-##<h1 align="center">Hello, I'm Zlatislav! 👋</h1>
+<h1 align="center">
+  <img src="https://img.shields.io/badge/◉-00D9FF?style=for-the-badge" height="28"/>
+  <span>About Me</span>
+</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C++-Developer-7A0000?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Game-Development-6A0DAD?style=for-the-badge&logo=gamedeveloper&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Software-Engineering-3B0000?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-Developer-00D9FF?style=for-the-badge&logo=cplusplus&logoColor=00D9FF&labelColor=071525"/>
+  <img src="https://img.shields.io/badge/Game-Development-00D9FF?style=for-the-badge&logo=unrealengine&logoColor=00D9FF&labelColor=071525"/>
 </p>
 
-I'm a junior C++ developer and Software Engineering student with a strong passion for game development.
-
-I enjoy building software applications and gameplay projects, exploring programming concepts, and improving my problem-solving skills. My goal is to grow as a developer and pursue a career in the video game industry.
-
-<h2>
-  <img src="https://img.shields.io/badge/01-TECHNOLOGY%20STACK-7A0000?style=flat-square"/>
-</h2>
-
-##💻 Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/C++-7A0000?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3B0000?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-6A0DAD?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-B30000?style=for-the-badge&logo=javascript&logoColor=white"/>
+<p align="center">
+  I'm a junior C++ developer and Software Engineering student with a strong passion for game development.
+  <br/><br/>
+  I enjoy building software applications and gameplay projects, exploring programming concepts, and improving my problem-solving skills.
+  <br/>
+  My goal is to grow as a developer and pursue a career in the video game industry.
 </p>
 
-##⚙️ Core Concepts
+---
 
-Object-Oriented Programming (OOP)
+<h1 align="center">
+  <img src="https://img.shields.io/badge/⚙-00D9FF?style=for-the-badge" height="28"/>
+  <span>Tech Stack</span>
+</h1>
 
-Data Structures
+<h3 align="center">Programming Languages</h3>
 
-Algorithms
-
-Memory Management
-
-🔧 Tools & Development Environment
-
-<p>
-  <img src="https://img.shields.io/badge/Visual%20Studio-6A0DAD?style=for-the-badge&logo=visualstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-3B0000?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-B30000?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-7A0000?style=for-the-badge&logo=github&logoColor=white"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-00A6D6?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-<h2>
-  <img src="https://img.shields.io/badge/02-FEATURED%20PROJECTS-7A0000?style=flat-square"/>
-</h2>
+<h3 align="center">Technologies & Tools</h3>
 
-Here are some of my most valuable projects, showcasing my programming logic, software design, and problem-solving abilities.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,mysql&theme=dark"/>
+</p>
+
+<h3 align="center">Core Concepts</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Object--Oriented%20Programming-0077B6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data%20Structures-005F99?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Algorithms-00A6D6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Memory%20Management-0066CC?style=flat-square"/>
+</p>
+
+---
+
+<h1 align="center">
+  <img src="https://img.shields.io/badge/⌘-00D9FF?style=for-the-badge" height="28"/>
+  <span>Featured Projects</span>
+</h1>
+
+<p align="center">
+  Some of my most valuable projects, showcasing my programming logic, software design, and problem-solving abilities.
+</p>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-#🃏 Santase Card Game
+<h3>🃏 Santase Card Game</h3>
 
 A C++ console implementation of the traditional Bulgarian card game Santase (66), featuring the complete game rules and game state management.
 
+<p>
 <a href="https://github.com/Zlatislav06/Project_Sentese-66">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-7A0000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-0077B6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-#⚔️ RPG Text-Based Battler
+<h3>⚔️ RPG Text-Based Battler</h3>
 
 A C++ console-based RPG featuring a turn-based combat system, character classes, damage balancing formulas, and a focus on memory management.
 
-<a href="https://github.com/Zlatislav06/Project_RPG_Battler">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-6A0DAD?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-  </tr>
-  <tr>
-    <td colspan="2">
-
-#🎓 FMI Semester Projects
-
-A collection of academic projects and programming assignments from my university studies, demonstrating my progress in C++, OOP, and software development.
-
 <p>
-<a href="https://github.com/Zlatislav06/FMI-OOP-Semester-2-CPP">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-3B0000?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Zlatislav06/Project_RPG_Battler">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-68217A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
 </td>
-  </tr>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<h3>🎓 FMI Semester Projects</h3>
+
+A collection of academic projects and programming assignments from my university studies, demonstrating my progress in C++, OOP, and software development.
+
+<a href="https://github.com/Zlatislav06/FMI-OOP-Semester-2-CPP">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-005F99?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
 </table>
 
-<h2>
-  <img src="https://img.shields.io/badge/03-CAREER%20GOALS-7A0000?style=flat-square"/>
-</h2>
+---
 
-I am currently preparing to apply for a C++ Game Programmer Intern position at Gameloft Sofia.
+<h1 align="center">
+  <img src="https://img.shields.io/badge/✦-00D9FF?style=for-the-badge" height="28"/>
+  <span>Career Goals</span>
+</h1>
 
-My main areas of interest include:
+<p align="center">
+  I am currently preparing to apply for a
+  <br/>
+  <strong>C++ Game Programmer Intern</strong> position at
+  <strong>Gameloft Sofia</strong>.
+</p>
 
-Video Game Development
+<h3 align="center">Areas of Interest</h3>
 
-Writing clean, efficient, and optimized code
+<p align="center">
+  🎮 Game Development
+  <br/>
+  💻 Clean & Optimized Code
+  <br/>
+  ⚙️ Low-Level Programming
+  <br/>
+  🧠 Algorithms & Data Structures
+  <br/>
+  🔧 Memory Management
+</p>
 
-Low-Level Programming
+<p align="center">
+  I am continuously improving my programming skills through personal projects, academic assignments, and independent learning.
+</p>
 
-Algorithms and Data Structures
+---
 
-Memory Management
+<h1 align="center">
+  <img src="https://img.shields.io/badge/✉-00D9FF?style=for-the-badge" height="28"/>
+  <span>Contact</span>
+</h1>
 
-Developing effective software solutions
-
-I am continuously working on improving my programming skills through personal projects, academic assignments, and independent learning.
-
-<h2>
-  <img src="https://img.shields.io/badge/04-CONTACT-7A0000?style=flat-square"/>
-</h2>
-
-<p>
+<p align="center">
   <a href="https://tinyurl.com/ucj2jtcc">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:zlati.varna.bg@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-B30000?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact-00A6D6?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b30000,50:7a0000,100:3b0000&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:003B66,100:061426&height=120&section=footer"/>
 
-Thanks for visiting my GitHub profile!
+<strong>Thanks for visiting my GitHub profile!</strong>
 
 <sub>Building ideas through code. One project at a time.</sub>
 
