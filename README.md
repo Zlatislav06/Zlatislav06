@@ -33,8 +33,11 @@
   <img src="https://img.shields.io/badge/⚙-00D9FF?style=for-the-badge" height="28"/>
   <span>Tech Stack</span>
 </h1>
-
-<h3 align="left">Programming Languages</h3>
+<table>
+ <tr>
+ 
+<td width="50%" valign="top">
+<h3>Programming Languages</h3>
 
 <p align="left">
   <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
@@ -43,12 +46,21 @@
   <img src="https://img.shields.io/badge/SQL-00A6D6?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-<h3 align="left">Technologies & Tools</h3>
+ </tr>
+  </td>
+  <tr>
+<td width="50%" valign="top">
+<h3>Technologies & Tools</h3>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,mysql&theme=dark"/>
 </p>
 
+</tr>
+ </td>
+
+ <tr>
+ <td colspan="2">
 <h3 align="left">Core Concepts</h3>
 
 <p align="left">
@@ -57,7 +69,9 @@
   <img src="https://img.shields.io/badge/Algorithms-00A6D6?style=flat-square"/>
   <img src="https://img.shields.io/badge/Memory%20Management-0066CC?style=flat-square"/>
 </p>
-
+</td>
+</tr>
+</table>
 ---
 
 <h1 align="left">
