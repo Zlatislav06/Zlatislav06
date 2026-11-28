@@ -21,7 +21,7 @@
 
 </div>
 
-<h1 align="center">Hello, I'm Zlatislav! 👋</h1>
+##<h1 align="center">Hello, I'm Zlatislav! 👋</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C++-Developer-7A0000?style=for-the-badge&logo=cplusplus&logoColor=white"/>
@@ -37,7 +37,7 @@ I enjoy building software applications and gameplay projects, exploring programm
   <img src="https://img.shields.io/badge/01-TECHNOLOGY%20STACK-7A0000?style=flat-square"/>
 </h2>
 
-💻 Programming Languages
+##💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/C++-7A0000?style=for-the-badge&logo=cplusplus&logoColor=white"/>
@@ -46,7 +46,7 @@ I enjoy building software applications and gameplay projects, exploring programm
   <img src="https://img.shields.io/badge/JavaScript-B30000?style=for-the-badge&logo=javascript&logoColor=white"/>
 </p>
 
-⚙️ Core Concepts
+##⚙️ Core Concepts
 
 Object-Oriented Programming (OOP)
 
@@ -75,7 +75,7 @@ Here are some of my most valuable projects, showcasing my programming logic, sof
   <tr>
     <td width="50%" valign="top">
 
-🃏 Santase Card Game
+#🃏 Santase Card Game
 
 A C++ console implementation of the traditional Bulgarian card game Santase (66), featuring the complete game rules and game state management.
 
@@ -86,7 +86,7 @@ A C++ console implementation of the traditional Bulgarian card game Santase (66)
 </td>
 <td width="50%" valign="top">
 
-⚔️ RPG Text-Based Battler
+#⚔️ RPG Text-Based Battler
 
 A C++ console-based RPG featuring a turn-based combat system, character classes, damage balancing formulas, and a focus on memory management.
 
@@ -99,7 +99,7 @@ A C++ console-based RPG featuring a turn-based combat system, character classes,
   <tr>
     <td colspan="2">
 
-🎓 FMI Semester Projects
+#🎓 FMI Semester Projects
 
 A collection of academic projects and programming assignments from my university studies, demonstrating my progress in C++, OOP, and software development.
 
