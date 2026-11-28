@@ -116,6 +116,12 @@ A collection of academic projects and programming assignments from my university
 
 ---
 
+<p align="center">
+  <img src="assets/particle-banner.gif" width="100%" alt="Animated Particle Banner"/>
+</p>
+
+---
+
 <h1 align="center">
   <img src="https://img.shields.io/badge/✦-00D9FF?style=for-the-badge" height="28"/>
   <span>Career Goals</span>
@@ -169,8 +175,6 @@ A collection of academic projects and programming assignments from my university
 <strong>Thanks for visiting my GitHub profile!</strong>
 
 <sub>Building ideas through code. One project at a time.</sub>
-<p align="center">
-  <img src="assets/particle-banner.gif" width="100%" alt="Animated Particle Banner"/>
-</p>
+
 
 </div>
