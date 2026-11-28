@@ -4,6 +4,7 @@
 <p align="center">
   <img
    src="assets/particle-banner.gif"
+    hight="50%"
     width="100%"
     alt="Animated Particle Banner"
   />
@@ -49,14 +50,14 @@ const developer = {
     interests: [
         "Software Development",
         "Algorithms & Data Structures",
-        "Web Development",
+        "Backend Development",
         "Problem Solving"
     ],
     currentlyLearning: [
         "C++",
         "C#",
-        "PHP",
-        "JavaScript"
+        "Python",
+        "SQL"
     ],
     motto: "Turning ideas into reality through code."
 };
