@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="assets/Github_begin.mp4"
+   src="assets/particle-banner.gif"
     width="100%"
     alt="Animated Particle Banner"
   />
