@@ -1,28 +1,154 @@
-<!--<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:3b0000,50:7a0000,100:b30000&customColorList=18,20,22,24&text=Златислав%20Пантелеев&fontSize=65&fontAlign=50&fontAlignY=38&desc=Програмист%20%7C%20Трета%20степен&descAlign=50&descAlignY=63&animation=fadeIn" width="100%" />
-<hr style="border: 1px solid #6a0dad; width: 50%;">
-</div>-->
-# Здравейте, аз съм Златислав! 👋
 
-Аз съм младши C++ програмист и студент по Софтуерно инженерство, с фокус и страст към гейм девълъпмънта (Game Development). В момента разработвам разнообразни софтуерни и геймплей проекти, като целта ми е развитие в сферата на игрите.
+<!-- ========== ANIMATED BANNER ========== -->
 
-## 🛠️ Технологичен стек
-* **Езици за програмиране:** C++ (Основен), Python, Java, JavaScript
-* **Концепции:** ООП (Обектно-ориентирано програмиране), Структури от данни, Алгоритми, Управление на паметта
-* **Инструменти:** Visual Studio, VS Code, Git & GitHub
+<p align="center">
+  <img src="assets/particle-banner.gif"
+       width="100%"
+       alt="Animated Digital Particle Banner"/>
+</p>
 
-## ⚔️ Ключови проекти (Портфолио)
+<h1 align="center">
+  Zlatislav Panteleev
+</h1>
 
-Тук можете да разгледате най-ценните ми проекти, в които демонстрирам чиста логика, архитектура и алгоритми:
+<h3 align="center">
+  <code>&lt; Software Developer /&gt;</code>
+</h3>
 
-* **[🃏 Santase Card Game](https://github.com/Zlatislav06/Project_Sentese-66)** — Конзолна реализация на българската игра на карти „Сантасе“ (66) на C++, с имплементирани пълни правила и управление на състоянията на играта.
-* **[⚔️ RPG Text-Based Battler](https://github.com/Zlatislav06/Project_RPG_Battler)** — C++ конзолна ролева игра с поредова бойна система, класове от герои, формули за баланс на щетите и фокус върху управлението на паметта.
-* **[🎓 FMI Semester Projects](https://github.com/Zlatislav06/FMI-OOP-Semester-2-CPP)** — Колекция от академични проекти и задачи от следването ми, демонстриращи напредък в ООП и C++ структури.
+<p align="center">
+  Building ideas into digital experiences.
+</p>
 
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Profile-0d1117?style=for-the-badge&logo=github&logoColor=00d9ff"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=ff00ff"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d9ff"/>
+  </a>
+</p>
 
-## 📈 Моите цели
-В момента активно се подготвям за кандидатстване за **C++ Game Programmer Intern** в Gameloft Sofia. Проявявам голям интерес към писането на чист, оптимизиран код и нисково ниво на програмиране.
+---
 
-## 📬 Контакти
-* **LinkedIn:** https://tinyurl.com/ucj2jtcc
-* **Email:** zlati.varna.bg@gmail.com
+<!-- ========== ABOUT ME ========== -->
+
+<h2>
+  <img src="https://img.shields.io/badge/-01-00d9ff?style=flat-square"/>
+  About Me
+</h2>
+
+```javascript
+const developer = {
+    name: "Zlatislav Panteleev",
+    role: "Software Developer",
+    interests: [
+        "Software Development",
+        "Algorithms & Data Structures",
+        "Web Development",
+        "Problem Solving"
+    ],
+    currentlyLearning: [
+        "C++",
+        "C#",
+        "PHP",
+        "JavaScript"
+    ],
+    motto: "Turning ideas into reality through code."
+};
+```
+
+---
+
+<!-- ========== TECH STACK ========== -->
+
+<h2>
+  <img src="https://img.shields.io/badge/-02-00d9ff?style=flat-square"/>
+  Tech Stack
+</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,cpp,cs,mysql,bootstrap,git,github,vscode&theme=dark"/>
+</p>
+
+---
+
+<!-- ========== PROJECTS ========== -->
+
+<h2>
+  <img src="https://img.shields.io/badge/-03-00d9ff?style=flat-square"/>
+  Featured Projects
+</h2>
+
+<table>
+<tr>
+<td width="50%">
+
+### PharmaControl
+
+A web platform for pharmacy management.
+
+**Technologies:**
+- HTML / CSS
+- JavaScript
+- PHP
+- MySQL
+
+<a href="https://github.com/YOUR_USERNAME/PharmaControl">
+  View Project →
+</a>
+
+</td>
+<td width="50%">
+
+### More Projects
+
+A collection of programming projects, experiments and problem-solving challenges.
+
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+  Explore Repositories →
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ========== GITHUB STATISTICS ========== -->
+
+<h2>
+  <img src="https://img.shields.io/badge/-04-00d9ff?style=flat-square"/>
+  GitHub Statistics
+</h2>
+
+<p align="center">
+  <img height="180"
+       src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=FF00FF"/>
+  <img height="180"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF"/>
+</p>
+
+---
+
+<!-- ========== CONTRIBUTION GRAPH ========== -->
+
+<h2 align="center">
+  Contribution Activity
+</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=00D9FF&line=FF00FF&point=FFFFFF&area=true&hide_border=true"/>
+</p>
+
+---
+
+<p align="center">
+  <code>01001000 01100101 01101100 01101100 01101111</code>
+  <br/>
+  <b>Thanks for visiting my profile!</b>
+  <br/>
+  <img src="https://img.shields.io/badge/Powered%20by-Creativity-00d9ff?style=flat-square"/>
+</p>
