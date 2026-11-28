@@ -9,17 +9,17 @@
 
 </div>
 
-<h1 align="center">
+<h1 align="left">
   <img src="https://img.shields.io/badge/◉-00D9FF?style=for-the-badge" height="28"/>
   <span>About Me</span>
 </h1>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/C%2B%2B-Developer-00D9FF?style=for-the-badge&logo=cplusplus&logoColor=00D9FF&labelColor=071525"/>
   <img src="https://img.shields.io/badge/Game-Development-00D9FF?style=for-the-badge&logo=unrealengine&logoColor=00D9FF&labelColor=071525"/>
 </p>
 
-<p align="center">
+<p align="left">
   I'm a junior C++ developer and Software Engineering student with a strong passion for game development.
   <br/><br/>
   I enjoy building software applications and gameplay projects, exploring programming concepts, and improving my problem-solving skills.
@@ -29,29 +29,29 @@
 
 ---
 
-<h1 align="center">
+<h1 align="left">
   <img src="https://img.shields.io/badge/⚙-00D9FF?style=for-the-badge" height="28"/>
   <span>Tech Stack</span>
 </h1>
 
-<h3 align="center">Programming Languages</h3>
+<h3 align="left">Programming Languages</h3>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-00A6D6?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-<h3 align="center">Technologies & Tools</h3>
+<h3 align="left">Technologies & Tools</h3>
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,mysql&theme=dark"/>
 </p>
 
-<h3 align="center">Core Concepts</h3>
+<h3 align="left">Core Concepts</h3>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Object--Oriented%20Programming-0077B6?style=flat-square"/>
   <img src="https://img.shields.io/badge/Data%20Structures-005F99?style=flat-square"/>
   <img src="https://img.shields.io/badge/Algorithms-00A6D6?style=flat-square"/>
@@ -60,7 +60,7 @@
 
 ---
 
-<h1 align="center">
+<h1 align="left">
   <img src="https://img.shields.io/badge/⌘-00D9FF?style=for-the-badge" height="28"/>
   <span>Featured Projects</span>
 </h1>
@@ -122,21 +122,21 @@ A collection of academic projects and programming assignments from my university
 
 ---
 
-<h1 align="center">
+<h1 align="left">
   <img src="https://img.shields.io/badge/✦-00D9FF?style=for-the-badge" height="28"/>
   <span>Career Goals</span>
 </h1>
 
-<p align="center">
+<p align="left">
   I am currently preparing to apply for a
   <br/>
   <strong>C++ Game Programmer Intern</strong> position at
   <strong>Gameloft Sofia</strong>.
 </p>
 
-<h3 align="center">Areas of Interest</h3>
+<h3 align="left">Areas of Interest</h3>
 
-<p align="center">
+<p align="left">
   🎮 Game Development
   <br/>
   💻 Clean & Optimized Code
@@ -148,18 +148,18 @@ A collection of academic projects and programming assignments from my university
   🔧 Memory Management
 </p>
 
-<p align="center">
+<p align="left">
   I am continuously improving my programming skills through personal projects, academic assignments, and independent learning.
 </p>
 
 ---
 
-<h1 align="center">
+<h1 align="left">
   <img src="https://img.shields.io/badge/✉-00D9FF?style=for-the-badge" height="28"/>
   <span>Contact</span>
 </h1>
 
-<p align="center">
+<p align="left">
   <a href="https://tinyurl.com/ucj2jtcc">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -168,7 +168,7 @@ A collection of academic projects and programming assignments from my university
   </a>
 </p>
 
-<div align="center">
+<div align="left">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:003B66,100:061426&height=120&section=footer"/>
 
