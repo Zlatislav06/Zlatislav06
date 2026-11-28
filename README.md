@@ -6,7 +6,7 @@
    src="assets/particle-banner.gif"
     hight: 100%
     widht: 100%
-    object-position: 50% 100%
+    object-position: 100% 50%
     alt="Animated Particle Banner"
   />
 </p>
