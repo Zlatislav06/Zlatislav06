@@ -46,9 +46,9 @@
   <img src="https://img.shields.io/badge/SQL-00A6D6?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
- </tr>
+ 
   </td>
-  <tr>
+  
 <td width="50%" valign="top">
 <h3>Technologies & Tools</h3>
 
