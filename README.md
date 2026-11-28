@@ -4,7 +4,7 @@
 <p align="center">
   <img
    src="assets/particle-banner.gif"
-    hight="50%"
+    hight="30%"
     width="100%"
     alt="Animated Particle Banner"
   />
