@@ -10,7 +10,7 @@
 </div>
 
 <h1 align="left">
-  <img src="https://img.shields.io/badge/◉-00D9FF?style=for-the-badge" height="28"/>
+  <img src="https://img.shields.io/badge/◉-00D9FF?style=for-the-badge" height="35"/>
   <span>About Me</span>
 </h1>
 
@@ -30,7 +30,7 @@
 ---
 
 <h1 align="left">
-  <img src="https://img.shields.io/badge/⚙-00D9FF?style=for-the-badge" height="28"/>
+  <img src="https://img.shields.io/badge/⚙-00D9FF?style=for-the-badge" height="35"/>
   <span>Tech Stack</span>
 </h1>
 <table>
@@ -75,7 +75,7 @@
 ---
 
 <h1 align="left">
-  <img src="https://img.shields.io/badge/⌘-00D9FF?style=for-the-badge" height="28"/>
+  <img src="https://img.shields.io/badge/⌘-00D9FF?style=for-the-badge" height="35"/>
   <span>Featured Projects</span>
 </h1>
 
@@ -137,7 +137,7 @@ A collection of academic projects and programming assignments from my university
 ---
 
 <h1 align="left">
-  <img src="https://img.shields.io/badge/✦-00D9FF?style=for-the-badge" height="28"/>
+  <img src="https://img.shields.io/badge/✦-00D9FF?style=for-the-badge" height="35"/>
   <span>Career Goals</span>
 </h1>
 
@@ -169,7 +169,7 @@ A collection of academic projects and programming assignments from my university
 ---
 
 <h1 align="left">
-  <img src="https://img.shields.io/badge/✉-00D9FF?style=for-the-badge" height="28"/>
+  <img src="https://img.shields.io/badge/✉-00D9FF?style=for-the-badge" height="35"/>
   <span>Contact</span>
 </h1>
 
