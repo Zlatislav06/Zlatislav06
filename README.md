@@ -2,7 +2,7 @@
 <!-- ========== ANIMATED BANNER ========== -->
 
 <p align="center">
-  <img src="assets/particle-banner.gif"
+  <img src="[assets/particle-banner.gif](https://s1.ezgif.com/tmp/ezgif-147b7c04a30dc653.gif)"
        width="100%"
        alt="Animated Digital Particle Banner"/>
 </p>
