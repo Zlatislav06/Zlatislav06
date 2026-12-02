@@ -72,7 +72,6 @@
 </td>
 </tr>
 </table>
----
 
 <h1 align="left">
   <img src="https://img.shields.io/badge/⌘-00D9FF?style=for-the-badge" height="35"/>
