@@ -143,7 +143,6 @@ A collection of academic projects and programming assignments from my university
 <p align="left">
  I am currently seeking opportunities as a <strong>C++ Game Programmer Intern</strong>, where I can apply my programming skills, further develop my technical knowledge, and gain practical experience in game development.
 </p>
-</br>
 <h3 align="left">Areas of Interest</h3>
 
 <p align="left">
